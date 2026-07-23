@@ -2,6 +2,8 @@
 
 # Hey, I'm Jaime 👋
 
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=jaimerabazo)](https://github.com/stats-organization/github-stats-extended)
+
 ### Computer Scientist · Data Engineer · Builder of things that actually run in production
 
 *Dual degree CS + Business · Madrid → Boston → Copenhagen → wherever's next*
