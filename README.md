@@ -1,40 +1,36 @@
 <div align="center">
 
-# Hey, I'm Jaime 👋
+# Jaime Rabazo
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=jaimerabazo)](https://github.com/stats-organization/github-stats-extended)
+Computer Science & Business student · Madrid
 
-### Computer Scientist · Data Engineer · Builder of things that actually run in production
-
-*Dual degree CS + Business · Madrid → Boston → Copenhagen → wherever's next*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaimerabazo)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaime.rabazofernandez@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jaimerabazo) · [Email](mailto:jaime.rabazofernandez@gmail.com)
 
 </div>
 
 ---
 
-## About me
+## About
 
-I cannot look at a messy dataset without wondering what it is trying to say.
+Finishing a dual degree in Computer Science and Business Administration at Universidad Carlos III de Madrid. I've spent the last year working on bid support and network automation at Telefónica — less glamorous than it sounds, mostly spreadsheets, debugging, and making sure numbers add up before a deadline.
 
-At Telefónica, I built ML systems running across 52,000+ LTE and NR cells and automated away 160 hours of monthly manual work — the equivalent of a full headcount, now operating at national scale. Not because I was told to. Because the data was clearly asking for it.
+I'm interested in data engineering and backend work in general. Still figuring out exactly where I want to specialize.
 
-I am finishing a dual degree in **Computer Science and Business Administration** at Universidad Carlos III de Madrid, with exchange stints at Northeastern University (Boston) and Copenhagen Business School. I care deeply about building things that work in the real world — pipelines, models, dashboards, systems.
+## Experience
 
-```python
-jaime = {
-    "currently":    "Bid Manager @ Telefónica Tech — working on €200M+ engagements",
-    "based_in":     "Madrid, Spain 🇪🇸",
-    "open_to":      ["Data Engineering", "ML Engineering", "Analytics", "Product"],
-    "belief":       "The best analysts don't answer the question asked. They answer the one that matters."
-}
-```
+- **Bid Manager, Telefónica Tech** *(Feb 2026 – present)*
+  Supporting technical and commercial input on active bids.
 
----
+- **Network Automation Engineer, Telefónica** *(Jun 2025 – Feb 2026)*
+  Built and deployed a set of forecasting models across Telefónica's LTE/NR network, automating part of what used to be manual monthly reporting.
 
-## 🛠️ Tech Stack
+## Education
+
+- BSc Computer Science & Engineering + BA Business Administration — Universidad Carlos III de Madrid (2022–2026)
+- Exchange semester — Copenhagen Business School (Spring 2025)
+- Exchange year — Northeastern University, Boston (2023–2024)
+
+## Stack
 
 **Data & ML**
 
@@ -57,58 +53,15 @@ jaime = {
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Cloud](https://img.shields.io/badge/Cloud_Computing-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 
----
+## Also
 
-## 💼 Experience Highlights
-
-**🔷 Bid Manager — Telefónica Tech** *(Feb 2026 – Present)*
-> Leading technical and commercial inputs on active bids, including a €200M+ cybersecurity and cloud engagement.
-
-**🔶 Network Automation Engineer — Telefónica** *(Jun 2025 – Feb 2026)*
-> Built ML-driven optimization across 52,000+ LTE and NR cells. Deployed 13 models for KPI forecasting. Automated 160 hrs/month of manual work — now running at national scale.
-
----
-
-## 🎓 Education
-
-| Degree | Institution | Period |
-|---|---|---|
-| B.Sc. Computer Science & Engineering *(8.23/10)* | Universidad Carlos III de Madrid | 2022 – 2026 |
-| B.A. Business Administration *(8.18/10)* | Universidad Carlos III de Madrid | 2022 – 2026 |
-| BBA Exchange | Copenhagen Business School | Jan – Jun 2025 |
-| CS + BBA Exchange *(3.75 GPA · Dean's List)* | Northeastern University, Boston | Sep 2023 – May 2024 |
-
----
-
-## 🏆 Recognition
-
-- 🥇 **Winners of RETO C4DX 2025** — Creativity for Digital Transformation in OHS
-- 🥇 **Winners of BE Hackathon Best UC3M - JetBrains** — Developed a PyCharm Plugin
-- 🎓 **Banco Santander Non-European Mobility Scholarship**
-- 📋 **Dean's List** — Khoury College of Computer Science, Northeastern University
-
----
-
-## 🌍 Beyond the terminal
-
-When I am not building pipelines, you might find me:
-- 🤝 Coordinating events for **150+ international students** as Treasurer at ESN UC3M
-- 🤖 Mentoring kids at **First Lego League** — competitor turned coach turned judge, 6+ years running
-- 🎤 On a stage somewhere, acting or public speaking
-- 📈 Reading about finance, AI, and whatever comes next
-
----
-
-## 🗣️ Languages
-
-🇪🇸 Spanish — Native &nbsp;|&nbsp; 🇬🇧 English — TOEFL iBT · Cambridge CAE
+- Treasurer at ESN UC3M, helping run events for exchange students
+- Coach/judge for First Lego League, on and off for a few years
 
 ---
 
 <div align="center">
 
-*"The best engineers I know don't just write code. They ask better questions."*
-
-⭐️ If something here is useful to you, feel free to use it.
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJtcnhiZG55aWw0a21jdnIzZ2R1d3JjMDJ0ZXBmMzhlaWx3cGYxdCZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/e6BTJ8bAak7V5Kv2FB/giphy.gif" width="180" alt="penguin"/>
 
 </div>
