@@ -12,8 +12,7 @@ Computer Science & Business student · Madrid
 
 ## About
 
-Finishing a dual degree in Computer Science and Business Administration at Universidad Carlos III de Madrid. I've spent the last year working on bid support and network automation at Telefónica — less glamorous than it sounds, mostly spreadsheets, debugging, and making sure numbers add up before a deadline.
-
+Finished a dual degree in Computer Science and Business Administration at Universidad Carlos III de Madrid. I've spent the last year working on bid support and network automation at Telefónica.
 I'm interested in data engineering and backend work in general. Still figuring out exactly where I want to specialize.
 
 ## Experience
